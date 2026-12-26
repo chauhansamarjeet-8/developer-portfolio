@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samarjeet | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="logo" href="#home">Samarjeet<span>.</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" id="home">
+      <div>
+        <p class="eyebrow">Computer Science Student</p>
+        <h1>Hi, I'm <span>Samarjeet.</span></h1>
+        <p>I build websites and enjoy turning ideas into working projects. Currently learning React and exploring
+          full-stack development.</p>
+        <div class="actions"><a class="btn primary" href="#projects">View Projects</a><a class="btn"
+            href="#contact">Contact Me</a></div>
+      </div>
+      <div class="code-card">
+        <div class="code-header">● ● ● <small>developer.js</small></div>
+        <pre><code>const developer = {
+  name: "Samarjeet",
+  role: "Web Developer",
+  skills: [
+    "HTML", "CSS",
+    "JavaScript", "React"
+  ],
+  status: "Learning"
+};</code></pre>
+      </div>
+    </section>
+    <section class="section container" id="about">
+      <p class="eyebrow">01 / Introduction</p>
+      <h2>About Me</h2>
+      <p>I'm a B.Sc. Computer Science student interested in web development. I like building practical projects, solving
+        problems and learning new technologies. My focus is on writing clean code and creating websites that work well
+        on every screen.</p>
+    </section>
+    <section class="section container" id="skills">
+      <p class="eyebrow">02 / Toolkit</p>
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <article>
+          <h3>HTML5</h3>
+          <p>Semantic structure and forms</p>
+        </article>
+        <article>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid and responsive layouts</p>
+        </article>
+        <article>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation and interactivity</p>
+        </article>
+        <article>
+          <h3>React</h3>
+          <p>Components, props and hooks</p>
+        </article>
+      </div>
+    </section>
+    <section class="section container" id="projects">
+      <p class="eyebrow">03 / Selected Work</p>
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article>
+          <p class="eyebrow">01</p>
+          <h3>Algorithm Visualizer</h3>
+          <p>An interactive tool for understanding sorting algorithms through step-by-step animations.</p>
+          <p class="tech">HTML · CSS · JavaScript</p>
+        </article>
+        <article>
+          <p class="eyebrow">02</p>
+          <h3>Synthetic Data Forge</h3>
+          <p>A web application for generating customizable synthetic datasets for testing and learning.</p>
+          <p class="tech">Python · Flask · SQLite</p>
+        </article>
+      </div>
+    </section>
+    <section class="section container " id="contact">
+      <p class="eyebrow">04 / Get in Touch</p>
+      <h2>Let's Connect</h2>
+      <p>Have a project or an opportunity? Feel free to reach out.</p>
+      <div class="actions social"><a href="https://github.com/chauhansamarjeet-8" target="_blank"
+          rel="noopener noreferrer">GitHub ↗</a><a
+          href="https://www.linkedin.com/in/samarjeet-chauhan-82389a458?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <p><a href="mailto:chauhansamarjeet203@gmail.com">chauhansamarjeet203@gmail.com</a></p>
+      </div>
+
+    </section>
+  </main>
+  <footer>
+    <div class="container">© <span id="year"></span> Samarjeet. Built with HTML, CSS &amp; JS.</div>
+  </footer>
+</body>
+
+</html>
